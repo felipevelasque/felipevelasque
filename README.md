@@ -15,7 +15,7 @@ Tenho 1 ano de experiência profissional criando e mantendo **APIs REST** e inte
 ## 🚀 Projetos em destaque
 
 - **[WSS Sguardo](https://github.com/jpkriger/wsssguardo)** (AGES/PUCRS): plataforma de análise de riscos. Endpoints REST em Spring Boot, autenticação com Spring Security e JWT, e front-end em React/TypeScript.
-- **[Vintex](https://github.com/Vintex-Ages/back-end)** (AGES/PUCRS): plataforma para brechós. API em FastAPI, modelagem do banco PostgreSQL com SQLAlchemy e testes com pytest.
+- **[Vintex](https://github.com/Vintex-Ages/vintex-prod)** (AGES/PUCRS): plataforma para brechós. API em FastAPI, modelagem do banco PostgreSQL com SQLAlchemy e testes com pytest.
 
 ## 📫 Contato
 
