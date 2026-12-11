@@ -9,15 +9,13 @@ Tenho 1 ano de experiência profissional criando e mantendo **APIs REST** e inte
 - **Back-end:** Java · Spring Boot · Spring Security (JWT) · Spring Data JPA · Hibernate · Python · FastAPI
 - **Bancos de dados:** MySQL · PostgreSQL
 - **Testes:** JUnit · Mockito · pytest
-- **Ferramentas:** Git · Docker · AWS · CI/CD com GitHub Actions
+- **Ferramentas:** Git · Docker · AWS · CI/CD
 - **Front-end:** React · TypeScript
 
 ## 🚀 Projetos em destaque
 
-- **WSS Sguardo** (AGES/PUCRS): plataforma de análise de riscos. Endpoints REST em Spring Boot, autenticação com Spring Security e JWT, e front-end em React/TypeScript.
-- **Vintex** (AGES/PUCRS): plataforma para brechós. API em FastAPI, modelagem do banco PostgreSQL com SQLAlchemy e testes com pytest.
-- **[triangle-testing-vv](https://github.com/felipevelasque/triangle-testing-vv)**: técnicas de teste de software (particionamento de equivalência e valores limite) em Java com JUnit e CI no GitHub Actions.
-- **[junit-beecrowd-2057](https://github.com/felipevelasque/junit-beecrowd-2057)**: testes automatizados com JUnit e Maven.
+- **[WSS Sguardo](https://github.com/jpkriger/wsssguardo)** (AGES/PUCRS): plataforma de análise de riscos. Endpoints REST em Spring Boot, autenticação com Spring Security e JWT, e front-end em React/TypeScript.
+- **[Vintex](https://github.com/Vintex-Ages/back-end)** (AGES/PUCRS): plataforma para brechós. API em FastAPI, modelagem do banco PostgreSQL com SQLAlchemy e testes com pytest.
 
 ## 📫 Contato
 
