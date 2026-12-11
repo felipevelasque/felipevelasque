@@ -6,11 +6,11 @@ Tenho 1 ano de experiência profissional criando e mantendo **APIs REST** e inte
 
 ## 🛠️ Stack
 
-**Back-end:** Java · Spring Boot · Spring Security (JWT) · Spring Data JPA · Hibernate · Python · FastAPI
-**Bancos de dados:** MySQL · PostgreSQL
-**Testes:** JUnit · Mockito · pytest
-**Ferramentas:** Git · Docker · AWS · CI/CD com GitHub Actions
-**Front-end:** React · TypeScript
+- **Back-end:** Java · Spring Boot · Spring Security (JWT) · Spring Data JPA · Hibernate · Python · FastAPI
+- **Bancos de dados:** MySQL · PostgreSQL
+- **Testes:** JUnit · Mockito · pytest
+- **Ferramentas:** Git · Docker · AWS · CI/CD com GitHub Actions
+- **Front-end:** React · TypeScript
 
 ## 🚀 Projetos em destaque
 
