@@ -2,7 +2,7 @@
 
 Desenvolvedor **back-end Java** em Porto Alegre, RS, e estudante de **Engenharia de Software na PUCRS**.
 
-Na **4HubX**, entrei como estagiário e fui promovido a Engenheiro de Software em 8 meses. Lá desenvolvi APIs REST e integrações com o **SAP S/4HANA** em Java e Node.js. Hoje estudo e construo sistemas back-end em que errar não é opção: consistência sob concorrência, mensageria confiável e testes que provam o comportamento.
+Na **4HubX**, entrei como estagiário e fui promovido a Engenheiro de Software em 8 meses. Lá desenvolvi APIs REST e integrações com o **SAP S/4HANA** em Java e Node.js. Hoje estudo e construo sistemas back-end: consistência sob concorrência, mensageria confiável e testes que provam o comportamento.
 
 ## 🚀 Projetos em destaque
 
